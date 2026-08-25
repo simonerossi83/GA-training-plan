@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Evolvi — training plan gamificato per la crescita professionale." />
+    <title>Evolvi — Digital Product Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 5-3 8 3 5-3v15l-5 3-8-3-5 3V6Z"/><path d="M8 3v15M16 6v15"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M18 6 21 3M17 3h4v4"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.3 4.2L17 9l-3.7 1.8L12 15l-1.3-4.2L7 9l3.7-1.8L12 3Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7L19 15ZM5 12l.7 2.3L8 15l-2.3.7L5 18l-.7-2.3L2 15l2.3-.7L5 12Z"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8 14-1 8 5-3 5 3-1-8"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.7-5 3.3-7 8-7s7.3 2 8 7"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v16H7.5A3.5 3.5 0 0 0 4 21.5v-16Z"/><path d="M4 18h16"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="14" height="14" rx="3"/><path d="m17 10 4-2v8l-4-2v-4Z"/></symbol>
+      <symbol id="i-quiz" viewBox="0 0 24 24"><path d="M9.1 9a3 3 0 1 1 5.8 1c-.7 1.8-2.9 1.8-2.9 4"/><path d="M12 18h.01"/><circle cx="12" cy="12" r="10"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4.4 0 7-3 7-7.2 0-3.5-2-6.8-5.7-10.8.2 3-1.7 4.8-3 6.2.1-2.4-1.3-4-2.2-4.9C6.7 8 5 11.4 5 14.8 5 19 7.6 22 12 22Z"/><path d="M9.5 18c0-2 1.1-3.7 2.7-5.5.1 1.4.9 2.2 1.5 2.9.5.6.8 1.3.8 2.1a2.5 2.5 0 0 1-5 .5Z"/></symbol>
+      <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 22V3M5 4h12l-2 4 2 4H5"/></symbol>
+      <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 5h2a4 4 0 0 1 4 4v5a4 4 0 0 0 4 4M14 10a4 4 0 0 1 4-4"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+      <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v9l6 3"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    </svg>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigazione principale">
+        <a class="brand" href="#" aria-label="Evolvi home">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-name">evolvi</span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav">
+          <button class="nav-item" data-section="dashboard"><svg><use href="#i-radar"></use></svg><span>Dashboard</span></button>
+          <button class="nav-item active" data-section="journey"><svg><use href="#i-map"></use></svg><span>Journey</span></button>
+          <button class="nav-item" data-section="missions"><svg><use href="#i-target"></use></svg><span>Missioni</span><b class="nav-count">3</b></button>
+          <button class="nav-item" data-section="skills"><svg><use href="#i-spark"></use></svg><span>Skill</span></button>
+          <button class="nav-item" data-section="achievements"><svg><use href="#i-award"></use></svg><span>Traguardi</span></button>
+        </nav>
+
+        <div class="sidebar-spacer"></div>
+        <div class="streak-card">
+          <span class="streak-icon"><svg><use href="#i-flame"></use></svg></span>
+          <div><strong>12 giorni</strong><span>Serie attiva</span></div>
+        </div>
+        <button class="nav-item profile-link" data-section="profile"><span class="mini-avatar">AR</span><span>Il mio profilo</span><svg class="chevron"><use href="#i-chevron"></use></svg></button>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu icon-button" aria-label="Apri menu"><svg><use href="#i-menu"></use></svg></button>
+          <div class="breadcrumbs"><span id="page-area">La mia formazione</span><svg><use href="#i-chevron"></use></svg><strong id="page-context">Digital Product Academy</strong></div>
+          <div class="topbar-actions">
+            <button class="icon-button notification-button" id="notification-button" aria-label="Notifiche"><svg><use href="#i-bell"></use></svg><i></i></button>
+            <button class="user-menu" id="role-menu-button"><span class="avatar">AR</span><span class="user-copy"><strong>Alessia Riva</strong><small id="active-role-label">Learner · Product Designer</small></span><svg><use href="#i-chevron-down"></use></svg></button>
+            <div class="role-popover" id="role-popover" hidden>
+              <span>CAMBIA PROSPETTIVA</span>
+              <button class="active" data-role="learner"><i class="avatar role-avatar">AR</i><span><strong>Learner</strong><small>Il mio percorso</small></span><svg><use href="#i-check"></use></svg></button>
+              <button data-role="manager"><i class="avatar role-avatar manager-avatar">MR</i><span><strong>Manager</strong><small>Team e competenze</small></span><svg><use href="#i-check"></use></svg></button>
+              <button data-role="admin"><i class="avatar role-avatar admin-avatar">AD</i><span><strong>Administrator</strong><small>Learning management</small></span><svg><use href="#i-check"></use></svg></button>
+            </div>
+          </div>
+        </header>
+
+        <div class="journey-view app-view active" id="journey-view">
+        <section class="journey-header">
+          <div class="journey-title">
+            <span class="eyebrow"><i></i> PERCORSO ATTIVO</span>
+            <h1>Digital Product Academy</h1>
+            <p>Costruisci le competenze per guidare prodotti digitali di valore.</p>
+          </div>
+          <div class="progress-cluster" aria-label="Riepilogo progressi">
+            <div class="level-badge"><span>LV.</span><strong>7</strong></div>
+            <div class="xp-progress">
+              <div class="xp-line"><strong>Specialist</strong><span><b id="xp-current">2.450</b> / 3.000 XP</span></div>
+              <div class="progress-bar"><i id="xp-bar" style="width:81.7%"></i></div>
+              <small>550 XP al prossimo livello</small>
+            </div>
+            <div class="journey-ring" style="--progress:42"><span><strong id="journey-percent">42%</strong><small>Journey</small></span></div>
+          </div>
+        </section>
+
+        <section class="map-card">
+          <div class="map-toolbar">
+            <div class="view-toggle" role="tablist" aria-label="Visualizzazione percorso">
+              <button class="active" id="map-view-button" role="tab" aria-selected="true"><svg><use href="#i-map"></use></svg>Mappa</button>
+              <button id="list-view-button" role="tab" aria-selected="false"><span class="list-icon">☷</span>Lista</button>
+            </div>
+            <div class="path-pills" aria-label="Avanzamento rami">
+              <button class="path-pill active" data-filter="all"><i></i>Tutto il percorso</button>
+              <button class="path-pill" data-filter="product"><i></i>Product <b>67%</b></button>
+              <button class="path-pill" data-filter="agile"><i></i>Agile <b>20%</b></button>
+              <button class="path-pill" data-filter="business"><i></i>Business <b>0%</b></button>
+            </div>
+            <label class="map-search">
+              <svg><use href="#i-search"></use></svg>
+              <input id="node-search" type="search" placeholder="Cerca nella mappa" aria-label="Cerca nella mappa" />
+              <kbd>⌘ K</kbd>
+            </label>
+          </div>
+
+          <div class="workspace">
+            <div class="map-viewport" id="map-viewport" tabindex="0" aria-label="Mappa interattiva del percorso formativo. Trascina per esplorare.">
+              <div class="ambient ambient-one"></div>
+              <div class="ambient ambient-two"></div>
+              <div class="map-stage" id="map-stage">
+                <svg class="connections" id="connections" viewBox="0 0 1450 760" preserveAspectRatio="none" aria-hidden="true"></svg>
+                <div class="zone-label zone-foundation"><span>01</span><strong>FOUNDATION</strong></div>
+                <div class="zone-label zone-specialize"><span>02</span><strong>SPECIALIZE</strong></div>
+                <div class="zone-label zone-master"><span>03</span><strong>MASTER</strong></div>
+                <div id="nodes-layer"></div>
+                <div class="fog-of-war"><span><svg><use href="#i-lock"></use></svg> CONTINUA IL PERCORSO PER ESPLORARE</span></div>
+              </div>
+
+              <div class="map-hint"><span class="mouse-shape"></span>Trascina per esplorare</div>
+              <div class="zoom-controls" aria-label="Controlli mappa">
+                <button id="zoom-in" aria-label="Aumenta zoom">+</button>
+                <button id="zoom-out" aria-label="Riduci zoom">−</button>
+                <button id="center-map" aria-label="Centra sul nodo corrente"><svg><use href="#i-target"></use></svg></button>
+                <button id="fullscreen-map" aria-label="Schermo intero"><svg><use href="#i-expand"></use></svg></button>
+              </div>
+              <div class="mini-map" aria-hidden="true">
+                <span class="mini-line l1"></span><span class="mini-line l2"></span><span class="mini-line l3"></span>
+                <i class="m1 done"></i><i class="m2 done"></i><i class="m3 current"></i><i class="m4"></i><i class="m5"></i><i class="m6"></i>
+                <b></b>
+              </div>
+            </div>
+
+            <div class="journey-list" id="journey-list" hidden>
+              <div class="list-summary"><div><span>8 di 19 missioni completate</span><strong>Il prossimo passo è già pronto per te.</strong></div><button id="continue-from-list">Continua la missione <svg><use href="#i-chevron"></use></svg></button></div>
+              <div class="list-timeline" id="list-timeline"></div>
+            </div>
+
+            <aside class="mission-panel" id="mission-panel" aria-live="polite">
+              <div class="panel-topline"><span id="panel-status" class="status-badge in-progress"><i></i>IN CORSO</span><button id="close-panel" aria-label="Chiudi dettaglio"><svg><use href="#i-close"></use></svg></button></div>
+              <div class="mission-icon" id="panel-icon"><svg><use href="#i-target"></use></svg><span></span></div>
+              <span class="mission-kicker" id="panel-kicker">MISSIONE CORRENTE · TRAINING</span>
+              <h2 id="panel-title">Product Discovery</h2>
+              <p id="panel-description">Impara a identificare problemi reali e trasformarli in opportunità di prodotto validate.</p>
+
+              <div class="mission-meta">
+                <div><span>Durata</span><strong id="panel-duration">45 min</strong></div>
+                <div><span>Difficoltà</span><strong id="panel-difficulty">Intermedia</strong></div>
+                <div><span>Ricompensa</span><strong class="xp-reward" id="panel-xp">+150 XP</strong></div>
+              </div>
+
+              <div class="panel-section">
+                <span class="section-label">SKILL SVILUPPATE</span>
+                <div class="skill-tags" id="panel-skills"><span>Customer Research <b>+20</b></span><span>Product Thinking <b>+15</b></span></div>
+              </div>
+
+              <div class="panel-section prerequisite" id="panel-prerequisite">
+                <span class="section-label">PREREQUISITI</span>
+                <div><span class="check-circle"><svg><use href="#i-check"></use></svg></span><p><strong>Product Fundamentals</strong><small>Completato il 14 maggio</small></p></div>
+              </div>
+
+              <div class="mission-progress" id="mission-progress-wrap">
+                <div><span>Il tuo progresso</span><strong id="mission-progress-label">65%</strong></div>
+                <div class="progress-bar"><i id="mission-progress-bar" style="width:65%"></i></div>
+              </div>
+
+              <button class="primary-action" id="mission-action"><span>CONTINUA MISSIONE</span><svg><use href="#i-chevron"></use></svg></button>
+              <button class="secondary-action" id="coach-action"><span class="coach-spark">✦</span> Chiedi al Learning Coach</button>
+            </aside>
+          </div>
+        </section>
+        </div>
+
+        <section class="feature-view app-view" id="feature-view" hidden>
+          <header class="feature-header">
+            <div><span class="feature-eyebrow" id="feature-eyebrow">PLAYER OVERVIEW</span><h1 id="feature-title">Dashboard</h1><p id="feature-subtitle">Tutto ciò che ti serve per continuare a crescere.</p></div>
+            <div class="feature-actions" id="feature-actions"></div>
+          </header>
+          <div class="feature-content" id="feature-content"></div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="toast-icon"><svg><use href="#i-spark"></use></svg></span>
+      <div><strong id="toast-title">Missione completata!</strong><span id="toast-copy">+150 XP · Nuovo nodo sbloccato</span></div>
+      <button id="toast-close" aria-label="Chiudi notifica"><svg><use href="#i-close"></use></svg></button>
+    </div>
+
+    <div class="coach-popover" id="coach-popover" hidden>
+      <div class="coach-head"><span>✦</span><div><strong>EVA</strong><small>Learning Coach</small></div><button id="close-coach"><svg><use href="#i-close"></use></svg></button></div>
+      <p>Sei nel cuore del ramo Product. Completa <strong>Product Discovery</strong>: ti mancano circa 15 minuti e sbloccherai Customer Research.</p>
+      <div class="coach-prompts"><button>Perché questa missione?</button><button>Quali skill mi mancano?</button></div>
+    </div>
+
+    <aside class="notification-drawer" id="notification-drawer" hidden aria-label="Notifiche">
+      <div class="drawer-head"><div><span>AGGIORNAMENTI</span><h2>Notifiche</h2></div><button id="close-notifications"><svg><use href="#i-close"></use></svg></button></div>
+      <div class="notification-list">
+        <article class="unread"><span class="notification-icon amber"><svg><use href="#i-spark"></use></svg></span><div><strong>Nuovo ramo sbloccato</strong><p>Il percorso Agile è ora disponibile.</p><small>8 minuti fa</small></div></article>
+        <article class="unread"><span class="notification-icon green"><svg><use href="#i-award"></use></svg></span><div><strong>Badge ottenuto</strong><p>Hai conquistato “Foundation Hero”.</p><small>Ieri, 16:42</small></div></article>
+        <article><span class="notification-icon blue"><svg><use href="#i-target"></use></svg></span><div><strong>Weekly Quest</strong><p>Completa 2 missioni entro venerdì.</p><small>2 giorni fa</small></div></article>
+        <article><span class="notification-icon purple"><svg><use href="#i-user"></use></svg></span><div><strong>Messaggio dal mentor</strong><p>Marco ha lasciato un feedback sul tuo assignment.</p><small>4 giorni fa</small></div></article>
+      </div>
+      <button class="drawer-action">SEGNA TUTTE COME LETTE</button>
+    </aside>
+
+    <div class="celebration-modal" id="celebration-modal" hidden role="dialog" aria-modal="true" aria-labelledby="celebration-title">
+      <div class="celebration-card">
+        <div class="celebration-rays"></div><button id="close-celebration"><svg><use href="#i-close"></use></svg></button>
+        <span class="celebration-icon"><svg><use href="#i-award"></use></svg></span><span class="feature-eyebrow">MILESTONE UNLOCKED</span>
+        <h2 id="celebration-title">Product Practitioner</h2><p>Hai completato le fondamenta. Tre nuovi percorsi sono ora disponibili.</p>
+        <div class="celebration-rewards"><span><strong>+500</strong><small>XP</small></span><span><strong>1</strong><small>BADGE</small></span><span><strong>3</strong><small>NUOVI RAMI</small></span></div>
+        <button class="primary-action" id="celebration-action"><span>ESPLORA I NUOVI PERCORSI</span><svg><use href="#i-chevron"></use></svg></button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+  </body>
+</html>
